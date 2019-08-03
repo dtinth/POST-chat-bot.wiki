@@ -59,6 +59,6 @@ exports.endpoint = createEndpoint(async (request, response) => {
 })
 ```
 
-## Have more examples to share
+## Have more examples to share?
 
 Edit this page!
